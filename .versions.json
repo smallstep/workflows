@@ -6,8 +6,8 @@
   },
   "go:github.com/air-verse/air": {
     "$comment": "The latest air that may be considered.",
-    "url": "https://pkg.go.dev/github.com/air-verse/air@v1.67.5",
-    "version": "1.67.5"
+    "url": "https://pkg.go.dev/github.com/air-verse/air@v1.67.6",
+    "version": "1.67.6"
   },
   "go:golang.org/x/tools/cmd/goimports": {
     "$comment": "The latest goimports that builds may consider.",
