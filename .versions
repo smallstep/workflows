@@ -7,7 +7,7 @@
 go 1.27.5
 
 # The latest air that may be considered.
-go:github.com/air-verse/air 1.67.6
+go:github.com/air-verse/air 1.67.7
 
 # The latest goimports that builds may consider.
 go:golang.org/x/tools/cmd/goimports 0.54.0
